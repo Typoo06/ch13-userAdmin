@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<persistence xmlns="http://xmlns.jcp.org/xml/ns/persistence"
+             xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+             version="2.2"
+             xsi:schemaLocation="http://xmlns.jcp.org/xml/ns/persistence
+                                 http://xmlns.jcp.org/xml/ns/persistence/persistence_2_2.xsd">
+
+    <persistence-unit name="userAdminPU" transaction-type="RESOURCE_LOCAL">
+        <provider>org.eclipse.persistence.jpa.PersistenceProvider</provider>
+        <exclude-unlisted-classes>false</exclude-unlisted-classes>
+
+        <properties>
+            <!-- Kết nối -->
+            <property name="javax.persistence.jdbc.driver" value="com.microsoft.sqlserver.jdbc.SQLServerDriver"/>
+            <property name="javax.persistence.jdbc.url"
+                      value="jdbc:sqlserver://ngantruong-ltweb.database.windows.net:1433;databaseName=ch13-emailList;encrypt=true;trustServerCertificate=false;loginTimeout=30;"/>
+            <property name="javax.persistence.jdbc.user" value="ngantruong"/>
+            <property name="javax.persistence.jdbc.password" value="Truong@23162107"/>
+
+            <property name="javax.persistence.schema-generation.database.action"
+                      value="create"/>
+
+        </properties>
+    </persistence-unit>
+</persistence>
